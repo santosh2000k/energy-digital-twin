@@ -1,0 +1,8 @@
+[
+  {"id": "FR01", "type": "Refrigerator", "room": "Kitchen", "duty_cycle": "24x7"},
+  {"id": "AC01", "type": "AirConditioner", "room": "Bedroom", "duty_cycle": "evening"},
+  {"id": "WM01", "type": "WashingMachine", "room": "Utility", "duty_cycle": "occasional"},
+  {"id": "TV01", "type": "Television", "room": "LivingRoom", "duty_cycle": "evening"},
+  {"id": "PC01", "type": "Computer", "room": "Bedroom", "duty_cycle": "workhours"},
+  {"id": "LT01", "type": "Lighting", "room": "Hall", "duty_cycle": "evening"}
+]

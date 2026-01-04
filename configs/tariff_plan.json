@@ -1,0 +1,6 @@
+{
+  "peak_hours": [18, 22],
+  "rate_peak": 9.5,
+  "rate_offpeak": 5.2,
+  "currency": "INR"
+}
